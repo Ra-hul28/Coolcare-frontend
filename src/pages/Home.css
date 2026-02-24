@@ -1,0 +1,55 @@
+.home-page {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;   /* desktop */
+}
+
+/* RESET EXTRA VERTICAL GAPS BETWEEN HOME SECTIONS */
+.home-page > * {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* CONTROLLED SPACING BETWEEN SECTIONS */
+.home-page > * + * {
+  padding-top: 40px;
+}
+
+/* FIX GAP BETWEEN HOME INTRO & HOME BRANDS */
+.home-page > :nth-child(2) {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.home-page > :nth-child(3) {
+  margin-top: 0 !important;
+  padding-top: 32px;
+}
+
+/* NORMALIZE SECTION SPACING */
+.home-section {
+  margin: 0;
+  padding: 60px 0;
+}
+
+/* ===== MOBILE FIX ===== */
+@media (max-width: 768px) {
+  .home-page {
+    gap: 80px;  /* ✅ clean mobile spacing */
+  }
+}
+
+@media (max-width: 600px) {
+  .home-page > * + * {
+    padding-top: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-page > :nth-child(3) {
+    padding-top: 20px;
+  }
+}
+
+
+

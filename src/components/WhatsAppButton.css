@@ -1,0 +1,33 @@
+/* 💬 WHATSAPP FIXED */
+.whatsapp-btn {
+  position: fixed;
+  bottom: 18px;
+  left: 18px; /* moved slightly left */
+  width: 56px;
+  height: 56px;
+  background-color: #25d366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.whatsapp-btn img {
+  width: 30px;
+  height: 30px;
+}
+
+@media (max-width: 768px) {
+  .whatsapp-btn {
+    width: 46px;
+    height: 46px;
+    bottom: 14px;
+    left: 14px;
+  }
+
+  .whatsapp-btn img {
+    width: 22px;
+    height: 22px;
+  }
+}

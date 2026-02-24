@@ -1,0 +1,137 @@
+.home-intro {
+  width: 100%;
+  padding: 80px 0;
+  background: #ffffff;
+}
+
+.home-intro-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+/* IMAGE */
+.intro-image-wrapper {
+  border: 8px solid #f4c430; /* yellow frame */
+  padding: 10px;
+}
+
+.intro-image-wrapper img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* CONTENT */
+.intro-label {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: #f4c430;
+}
+
+.intro-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #0ea5e9;
+  margin: 10px 0 10px;
+}
+
+.intro-line {
+  width: 50px;
+  height: 4px;
+  background: #1b9aaa;
+  margin-bottom: 20px;
+}
+
+.intro-text {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.intro-text.light {
+  color: #777;
+}
+
+/* FEATURES */
+.intro-features {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.feature {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.feature-icon {
+  font-size: 28px;
+  color: #1b9aaa;
+}
+
+.feature h4 {
+  font-size: 18px;
+  margin-bottom: 5px;
+  color: #222;
+}
+
+.feature p {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* READ MORE BUTTON */
+.intro-readmore-btn {
+  display: inline-block;
+  background: #0ea5e9;
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.intro-readmore-btn:hover {
+  background-color: #14828f;
+  transform: translateY(-2px);
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .intro-readmore-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .home-intro-container {
+    grid-template-columns: 1fr;
+  }
+
+  .intro-title {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .intro-readmore-btn {
+    display: block;
+    width: 50%; /* Restricted width as requested */
+    margin: 0 auto; /* Centers the button */
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+  }
+}
