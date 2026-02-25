@@ -1,4 +1,3 @@
-// src/components/ContactSection.jsx
 import { useState } from "react";
 import "./ContactSection.css";
 
@@ -21,7 +20,8 @@ const ContactSection = () => {
     };
 
     try {
-      const response = await fetch("http://localhost:5000/api/contact", {
+      // Updated to use the environment variable for production
+      const response = await fetch(`${import.meta.env.VITE_API_URL}/api/contact`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(data),
@@ -39,7 +39,7 @@ const ContactSection = () => {
       }
     } catch (err) {
       setStatus("error");
-      setMessage("Network error. Check if backend is running on port 5000.");
+      setMessage("Failed to connect to the server. Please check your internet or try again later.");
     }
   };
 
