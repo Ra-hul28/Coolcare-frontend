@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import "./HomeBrands.css";
 
-import Bluestar from "../assets/brands/BlueStar.jpg";
+import Bluestar from "../assets/brands/Bluestar.jpg";
 import Carrier from "../assets/brands/Carrier.jpg";
 import Daikin from "../assets/brands/Daikin.jpg";
 import Godrej from "../assets/brands/Godrej.jpg";

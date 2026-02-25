@@ -1,4 +1,4 @@
-import './WhatsappButton.css';
+import './WhatsAppButton.css';
 import whatsapp from '../assets/Whatsapp.png'
 
 const WhatsAppButton = () => {
