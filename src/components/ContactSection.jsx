@@ -19,6 +19,9 @@ const ContactSection = () => {
       message: formData.get("message"),
     };
 
+    // Add this line at the very top of your handleSubmit function to debug
+    console.log("Connecting to:", import.meta.env.VITE_API_URL);
+
     try {
       // Updated to use the environment variable for production
       const response = await fetch(`${import.meta.env.VITE_API_URL}/api/contact`, {
