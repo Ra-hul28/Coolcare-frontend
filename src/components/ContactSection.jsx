@@ -8,7 +8,7 @@ const ContactSection = () => {
   const handleSubmit = async (e) => {
     e.preventDefault(); // ← CRITICAL: Stops page reload & ? in URL
     setStatus("sending");
-    setMessage("");
+    setMessage("Connecting to our secure server... (This may take up to 60 seconds on the first request)");
 
     const formData = new FormData(e.target);
     const data = {
