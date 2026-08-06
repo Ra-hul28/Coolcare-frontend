@@ -42,8 +42,15 @@ const About = () => {
               <span className="badge-text">WHO WE ARE</span>
               <h2>Trusted Service Provider</h2>
               <p>
-                Cool Care Experts is a leading AC service and AC repair company in Madurai, trusted for fast response, expert technicians, and affordable pricing. We specialize mainly in AC repair, AC installation, AC gas filling, AC maintenance, inverter AC service, split AC service, window AC service, compressor repair, and complete cooling solutions for homes, offices, and commercial spaces. When customers search for “AC service near me” or “Best AC repair in Madurai,” we aim to be the first and most reliable choice with same-day service, genuine spare parts, and long-lasting performance.
-Along with AC services as our core focus, we also provide washing machine repair, refrigerator (fridge) service, CCTV camera installation, and Aqua (RO) water purifier service, making us a complete home service solution. Our mission is to become the No.1 AC service provider in Madurai through quality workmanship, transparent pricing, strong customer reviews, and 100% satisfaction — delivering dependable service every time you call.
+                 For years, Cool Care Experts has been helping homeowners and businesses keep their essential systems running without interruption. From air conditioners that stop cooling on the hottest days to unexpected plumbing leaks and electrical issues, our experienced technicians provide practical solutions that customers can rely on.
+
+We believe professional service isn't just about fixing a problem—it's about arriving on time, identifying the real cause, explaining the solution clearly, and completing every job with attention to detail. That's why every service call is handled by skilled technicians using the right tools and proven repair methods.
+
+Our expertise includes AC repair, AC installation, AC maintenance, plumbing services, electrical works, motor repairs, and home maintenance solutions for residential and commercial properties. Whether it's routine servicing or an urgent repair, we focus on delivering long-lasting results instead of temporary fixes.
+
+Over the years, we've earned the trust of customers through honest pricing, transparent communication, quality workmanship, and dependable after-service support. Our goal is simple—to make home and business maintenance stress-free by providing reliable service whenever you need it.
+
+When you choose Cool Care Experts, you're choosing a team that values quality, customer satisfaction, and professional service above everything else.
               </p>
             </div>
           </div>
